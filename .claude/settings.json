@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_PLUGIN_ROOT=\"$(pwd)/.claude/plugins/watch\" bash .claude/plugins/watch/hooks/scripts/check-setup.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
